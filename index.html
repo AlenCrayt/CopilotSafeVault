@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>SafeVault</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #0f172a; color: #e2e8f0; padding: 2rem; }
+    .card { max-width: 420px; margin: 0 auto; background: #111827; border: 1px solid #334155; border-radius: 12px; padding: 2rem; }
+    label { display: block; margin-top: 1rem; font-weight: 600; }
+    input { width: 100%; box-sizing: border-box; padding: 0.7rem; border-radius: 8px; border: 1px solid #475569; background: #020817; color: #f8fafc; margin-top: 0.35rem; }
+    button { margin-top: 1.5rem; width: 100%; padding: 0.8rem; border: none; border-radius: 8px; background: #22c55e; color: black; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>SafeVault</h1>
+    <p>Secure credential and finance vault.</p>
+    <form action="/submit" method="post">
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" maxlength="30" required />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" maxlength="200" required />
+
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" maxlength="128" required />
+
+      <button type="submit">Create secure entry</button>
+    </form>
+  </div>
+</body>
+</html>
